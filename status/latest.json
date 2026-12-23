@@ -1,29 +1,14 @@
 {
- "started": "2026-12-22 10:56",
+ "started": "2026-12-23 09:05",
  "history": [
   {
    "stage": "台本を受け取り",
    "state": "running",
-   "time": "2026-12-22 10:56"
-  },
-  {
-   "stage": "準備中",
-   "state": "running",
-   "time": "2026-12-22 10:56"
-  },
-  {
-   "stage": "映像・声・動画を作成中",
-   "state": "running",
-   "time": "2026-12-22 10:57"
-  },
-  {
-   "stage": "映像・声・動画を作成中",
-   "state": "failure",
-   "time": "2026-12-22 10:57"
+   "time": "2026-12-23 09:05"
   }
  ],
- "state": "failure",
- "stage": "映像・声・動画を作成中",
+ "state": "running",
+ "stage": "台本を受け取り",
  "stages": [
   "台本を受け取り",
   "準備中",
@@ -31,10 +16,6 @@
   "確認待ちを作成中",
   "完成"
  ],
- "time": "2026-12-22 10:57",
- "run": "https://github.com/yuuya051611/sns-autopost/actions/runs/50949153971",
- "pr": "https://github.com/yuuya051611/sns-autopost/pull/11",
- "branch": "week-20261221-0110",
- "setup_log": "",
- "log": "環境変数 ANTHROPIC_API_KEY が設定されていません（GitHubのSecretsを確認してください）\n"
+ "time": "2026-12-23 09:05",
+ "run": "https://github.com/yuuya051611/sns-autopost/actions/runs/51204348317"
 }
