@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 08:55",
+ "updated": "2026-12-25 08:51",
  "posts": [
   {
    "id": "18180763648424830",
@@ -9,16 +9,16 @@
    "is_reel": true,
    "headline": null,
    "type": "reel",
-   "reach": 28,
+   "reach": 29,
    "views": 32,
    "saved": 1,
    "shares": 0,
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
    "avg_watch_sec": 9.4,
-   "save_rate": 0.0357,
+   "save_rate": 0.0345,
    "share_rate": 0.0,
-   "eng_rate": 0.0714
+   "eng_rate": 0.1034
   },
   {
    "id": "18029052881894594",
@@ -28,16 +28,16 @@
    "is_reel": true,
    "headline": null,
    "type": "reel",
-   "reach": 98,
-   "views": 110,
+   "reach": 99,
+   "views": 114,
    "saved": 1,
    "shares": 0,
-   "likes": 3,
+   "likes": 4,
    "comments": 0,
-   "avg_watch_sec": 5.8,
-   "save_rate": 0.0102,
+   "avg_watch_sec": 6.1,
+   "save_rate": 0.0101,
    "share_rate": 0.0,
-   "eng_rate": 0.0408
+   "eng_rate": 0.0505
   },
   {
    "id": "18224552533335752",
@@ -47,8 +47,8 @@
    "is_reel": false,
    "headline": null,
    "type": "image",
-   "reach": 34,
-   "views": 62,
+   "reach": 35,
+   "views": 63,
    "saved": 0,
    "shares": 0,
    "likes": 2,
@@ -56,23 +56,23 @@
    "avg_watch_sec": null,
    "save_rate": 0.0,
    "share_rate": 0.0,
-   "eng_rate": 0.0882
+   "eng_rate": 0.0857
   }
  ],
  "average": {
-  "reach": 53.3333,
-  "views": 68.0,
+  "reach": 54.3333,
+  "views": 69.6667,
   "saved": 0.6667,
   "shares": 0.0,
-  "save_rate": 0.0153,
+  "save_rate": 0.0149,
   "share_rate": 0.0,
-  "eng_rate": 0.0668,
-  "avg_watch_sec": 7.6
+  "eng_rate": 0.0799,
+  "avg_watch_sec": 7.75
  },
  "learnings": [
-  "一番保存・シェアされたのは「「星を上げれば順位が上がる」\n\n277店舗を数え」（保存率3.6%）。この型は続ける。",
+  "一番保存・シェアされたのは「「星を上げれば順位が上がる」\n\n277店舗を数え」（保存率3.5%）。この型は続ける。",
   "反応が弱かったのは「知らない間に、競合に負けてるかも。\n🍽️ 店舗・」（保存率0.0%）。つかみと中身を見直す。",
-  "平均リーチはリール63・画像34。リールの方が届いている。",
-  "リールの平均視聴時間は7.6秒。冒頭で離れている可能性が高いので、最初の1秒をもっと強く。"
+  "平均リーチはリール64・画像35。リールの方が届いている。",
+  "リールの平均視聴時間は7.8秒。冒頭で離れている可能性が高いので、最初の1秒をもっと強く。"
  ]
 }
